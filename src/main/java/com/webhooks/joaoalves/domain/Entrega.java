@@ -2,11 +2,13 @@ package com.webhooks.joaoalves.domain;
 
 import com.webhooks.joaoalves.domain.roles.StatusEntrega;
 import jakarta.persistence.*;
+import lombok.Builder;
 
 import java.time.Instant;
 
 @Entity
 @Table(name = "tb_entregas")
+@Builder
 public class Entrega {
 
     @Id

@@ -1,9 +1,11 @@
 package com.webhooks.joaoalves.domain;
 
 import jakarta.persistence.*;
+import lombok.Builder;
 
 @Entity
 @Table(name = "tb_assinaturas")
+@Builder
 public class Assinatura {
 
     @Id
