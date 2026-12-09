@@ -1,11 +1,13 @@
 package com.webhooks.joaoalves.domain;
 
 import jakarta.persistence.*;
+import lombok.Builder;
 
 import javax.annotation.processing.Generated;
 
 @Entity
 @Table(name = "tb_tipo_evento")
+@Builder
 public class TipoEvento {
 
     @Id

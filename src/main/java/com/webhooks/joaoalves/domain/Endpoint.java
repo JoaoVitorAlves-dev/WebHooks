@@ -29,20 +29,20 @@ public class Endpoint {
     @Column(nullable = false)
     private Boolean ativo = true;
 
-    @Column(nullable = false)
-    private Instant criado_em;
+    @Column(nullable = false, name = "criado_em")
+    private Instant criadoEm;
 
     public Endpoint() {
     }
 
-    public Endpoint(Long id, Usuario usuario, String url, String secret, String descricao, Boolean ativo, Instant criado_em) {
+    public Endpoint(Long id, Usuario usuario, String url, String secret, String descricao, Boolean ativo, Instant criadoEm) {
         this.id = id;
         this.usuario = usuario;
         this.url = url;
         this.secret = secret;
         this.descricao = descricao;
         this.ativo = ativo;
-        this.criado_em = criado_em;
+        this.criadoEm = criadoEm;
     }
 
     public Long getId() {
@@ -93,11 +93,11 @@ public class Endpoint {
         this.ativo = ativo;
     }
 
-    public Instant getCriado_em() {
-        return criado_em;
+    public Instant getCriadoEm() {
+        return criadoEm;
     }
 
-    public void setCriado_em(Instant criado_em) {
-        this.criado_em = criado_em;
+    public void setCriadoEm(Instant criadoEm) {
+        this.criadoEm = criadoEm;
     }
 }
