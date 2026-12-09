@@ -1,0 +1,5 @@
+CREATE TABLE tb_tipo_evento (
+    id        BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    nome      VARCHAR(100) NOT NULL UNIQUE,
+    descricao VARCHAR(255)
+);
